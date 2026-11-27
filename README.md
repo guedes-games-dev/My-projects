@@ -9,6 +9,8 @@ Bem-vindo ao **My-projects** — um repositório dedicado à organização, docu
 
 Aqui serão centralizadas aplicações, estudos, experimentos e soluções desenvolvidas com foco em boas práticas, aprendizado contínuo e qualidade de código.
 
+Atualmente, estou aprendendo **C#** e **Unity**, e vou compartilhar por aqui meus estudos e projetos conforme forem evoluindo.
+
 ## Projetos
 
 | Projeto | Descrição | Status |
@@ -18,6 +20,7 @@ Aqui serão centralizadas aplicações, estudos, experimentos e soluções desen
 ## Objetivos
 
 - Desenvolver aplicações práticas e bem estruturadas
+- Aprender C# e Unity criando projetos e experimentos
 - Aplicar boas práticas de programação
 - Explorar novas tecnologias e ferramentas
 - Manter projetos organizados e documentados
@@ -25,15 +28,12 @@ Aqui serão centralizadas aplicações, estudos, experimentos e soluções desen
 
 ## Tecnologias
 
+Atualmente, estou estudando:
+
+- C#
+- Unity
+
 As tecnologias utilizadas serão documentadas individualmente em cada projeto.
-
-Exemplos de tecnologias que podem ser utilizadas:
-
-- Linguagens de programação
-- Frameworks e bibliotecas
-- Bancos de dados
-- APIs
-- Ferramentas de desenvolvimento
 
 ## Como utilizar
 
@@ -68,9 +68,9 @@ Sugestões e melhorias são bem-vindas.
 
 ## Contato
 
-Para acompanhar os projetos e próximos desenvolvimentos, visite o perfil:
-
-- [GitHub](https://github.com/guedes-games-dev)
+- **WhatsApp:** [935383374](https://wa.me/935383374)
+- **Instagram:** [@altanio.guedes](https://www.instagram.com/altanio.guedes/?__pwa=1)
+- **GitHub:** [guedes-games-dev](https://github.com/guedes-games-dev)
 
 ## Licença
 
